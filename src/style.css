@@ -232,6 +232,12 @@ summary::after { content: ''; display: block; clear: both; }
 .library-more { justify-self: start; }
 .library-more span { color: var(--muted); font-size: .85em; }
 @media (prefers-reduced-motion: reduce) { .game-booths-chevron { transition: none; } }
+.vfm { display: grid; gap: clamp(1.5rem, 5vw, 3rem); align-items: center; justify-items: center; padding-block: 1rem 2rem; }
+.vfm-code { display: grid; gap: .75rem; justify-items: center; margin: 0; width: min(100%, 26rem); }
+.vfm-code img { display: block; width: 100%; height: auto; padding: 8%; background: #fff; border-radius: 1rem; image-rendering: pixelated; }
+.vfm-code figcaption { color: var(--muted); font: .85rem var(--mono); }
+.vfm-copy { display: grid; gap: .9rem; max-width: 40ch; }
+.vfm-copy .button { justify-self: start; display: inline-flex; align-items: center; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 @media (min-width: 640px) {
@@ -262,5 +268,6 @@ summary::after { content: ''; display: block; clear: both; }
   .welcome { grid-template-columns: minmax(0, 1.25fr) minmax(0, .85fr); gap: clamp(3rem, 8vw, 7rem); }
   .stats div { padding: .85rem 1.15rem; }
   .map-layout { grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); align-items: start; }
+  .vfm { grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); justify-items: start; }
   .game-plan-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
